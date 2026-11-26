@@ -46,37 +46,42 @@
 
 ## 🔧 Mes principaux projets
 
-### Moxon
+### À la une
 
 <table>
     <tr>
         <td width="50%" valign="top">
+            <a href="https://sylvain.sh/projet/ccleanup"><img src="assets/projects/ccleanup.webp" alt="ccleanup" width="100%"/></a><br>
+            <b>ccleanup</b> <a href="https://sylvain.sh/projet/ccleanup"><img src="https://api.sylvain.sh/v6/website/badge/ccleanup.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
+            <sub>Node.js · TypeScript · CLI</sub><br>
+            Nettoyage interactif des sessions Claude Code : repérez les plus lourdes, supprimez-les, soyez rappelé.<br>
+            <a href="https://sylvain.sh/projet/ccleanup">Découvrir</a> · <a href="https://github.com/20syldev/ccleanup">GitHub</a> · <a href="https://www.npmjs.com/package/ccleanup">npm</a>
+        </td>
+        <td width="50%" valign="top">
+            <a href="https://sylvain.sh/projet/tote"><img src="assets/projects/tote.webp" alt="tote" width="100%"/></a><br>
+            <b>tote</b> <a href="https://sylvain.sh/projet/tote"><img src="https://api.sylvain.sh/v6/website/badge/tote.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
+            <sub>Go · Bubble Tea</sub><br>
+            Lanceur en terminal pour SSH, dépôts, alias et fonctions. Le successeur de MN.<br>
+            <a href="https://sylvain.sh/projet/tote">Découvrir</a> · <a href="https://github.com/totecli/tote">GitHub</a>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <td width="33%" valign="top">
             <a href="https://sylvain.sh/projet/moxon"><img src="assets/projects/moxon.webp" alt="Moxon" width="100%"/></a><br>
             <b>Moxon</b> <a href="https://sylvain.sh/projet/moxon"><img src="https://api.sylvain.sh/v6/website/badge/moxon.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>Node.js · Express · TypeScript</sub><br>
             Package npm de plus de 40 modules, ou une API REST complète à héberger en une commande.<br>
             <a href="https://sylvain.sh/projet/moxon">Découvrir</a> · <a href="https://api.moxon.dev">api.moxon.dev</a> · <a href="https://npmjs.com/package/@moxon/api">npm</a>
         </td>
-        <td width="50%" valign="top">
+        <td width="33%" valign="top">
             <a href="https://sylvain.sh/projet/docs"><img src="assets/projects/docs.webp" alt="Moxon Docs" width="100%"/></a><br>
             <b>Moxon Docs</b> <a href="https://sylvain.sh/projet/docs"><img src="https://api.sylvain.sh/v6/website/badge/docs.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>Next.js · TypeScript · Tailwind CSS</sub><br>
             Documentation interactive : Try et Playground branchés sur l'API, recherche au clavier, v1 à v6 en FR/EN.<br>
             <a href="https://sylvain.sh/projet/docs">Découvrir</a> · <a href="https://moxon.dev">moxon.dev</a>
-        </td>
-    </tr>
-</table>
-
-### Nouveautés
-
-<table>
-    <tr>
-        <td width="33%" valign="top">
-            <a href="https://sylvain.sh/projet/tote"><img src="assets/projects/tote.webp" alt="tote" width="100%"/></a><br>
-            <b>tote</b> <a href="https://sylvain.sh/projet/tote"><img src="https://api.sylvain.sh/v6/website/badge/tote.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>Go · Bubble Tea</sub><br>
-            Lanceur en terminal pour SSH, dépôts, alias et fonctions. Le successeur de MN.<br>
-            <a href="https://sylvain.sh/projet/tote">Découvrir</a> · <a href="https://github.com/totecli/tote">GitHub</a>
         </td>
         <td width="33%" valign="top">
             <a href="https://sylvain.sh/projet/wispen"><img src="assets/projects/wispen.webp" alt="Wispen" width="100%"/></a><br>
@@ -85,13 +90,6 @@
             Tableau blanc open source, sans compte, entièrement dans le navigateur.<br>
             <a href="https://sylvain.sh/projet/wispen">Découvrir</a> · <a href="https://wispen.sylvain.sh">wispen.sylvain.sh</a>
         </td>
-        <td width="33%" valign="top">
-            <a href="https://sylvain.sh/projet/kao"><img src="assets/projects/kao.webp" alt="Kao" width="100%"/></a><br>
-            <b>Kao</b> <a href="https://sylvain.sh/projet/kao"><img src="https://api.sylvain.sh/v6/website/badge/kao.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>Next.js · Ruffle</sub><br>
-            Éditeur d'avatars manga dans le navigateur, avec export HD sans perte.<br>
-            <a href="https://sylvain.sh/projet/kao">Découvrir</a> · <a href="https://kao.sylvain.sh">kao.sylvain.sh</a>
-        </td>
     </tr>
 </table>
 
@@ -99,26 +97,35 @@
 
 <table>
     <tr>
-        <td width="33%" valign="top">
+        <td width="50%" valign="top">
             <a href="https://sylvain.sh/projet/dropr"><img src="assets/projects/dropr.webp" alt="Dropr" width="100%"/></a><br>
             <b>Dropr</b> <a href="https://sylvain.sh/projet/dropr"><img src="https://api.sylvain.sh/v6/website/badge/dropr.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>Node.js · TypeScript · CLI · 4.5.0</sub><br>
+            <sub>Node.js · TypeScript · CLI</sub><br>
             Serveur de CDN versionné, en ligne de commande et en bibliothèque.<br>
             <a href="https://sylvain.sh/projet/dropr">Découvrir</a> · <a href="https://dropr.sylvain.sh">dropr.sylvain.sh</a> · <a href="https://www.npmjs.com/package/dropr">npm</a>
         </td>
-        <td width="33%" valign="top">
+        <td width="50%" valign="top">
             <a href="https://sylvain.sh/projet/gft"><img src="assets/projects/gft.webp" alt="GFT" width="100%"/></a><br>
             <b>GFT</b> <a href="https://sylvain.sh/projet/gft"><img src="https://api.sylvain.sh/v6/website/badge/gft.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>Bash · CLI · 1.1.0</sub><br>
+            <sub>Bash · CLI</sub><br>
             Infos de releases GitHub et téléchargement d'assets, sans authentification.<br>
             <a href="https://sylvain.sh/projet/gft">Découvrir</a> · <a href="https://github.com/20syldev/gft">GitHub</a>
         </td>
-        <td width="33%" valign="top">
+    </tr>
+    <tr>
+        <td width="50%" valign="top">
             <a href="https://sylvain.sh/projet/logger"><img src="assets/projects/logger.webp" alt="Logger.ts" width="100%"/></a><br>
             <b>Logger.ts</b> <a href="https://sylvain.sh/projet/logger"><img src="https://api.sylvain.sh/v6/website/badge/logger.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>Node.js · TypeScript</sub><br>
             Logs structurés en JSON, avec thèmes, groupes et API HTTP intégrée.<br>
             <a href="https://sylvain.sh/projet/logger">Découvrir</a> · <a href="https://www.npmjs.com/package/@20syldev/logger.ts">npm</a>
+        </td>
+        <td width="50%" valign="top">
+            <a href="https://sylvain.sh/projet/kao"><img src="assets/projects/kao.webp" alt="Kao" width="100%"/></a><br>
+            <b>Kao</b> <a href="https://sylvain.sh/projet/kao"><img src="https://api.sylvain.sh/v6/website/badge/kao.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
+            <sub>Next.js · Ruffle</sub><br>
+            Éditeur d'avatars manga dans le navigateur, avec export HD sans perte.<br>
+            <a href="https://sylvain.sh/projet/kao">Découvrir</a> · <a href="https://kao.sylvain.sh">kao.sylvain.sh</a>
         </td>
     </tr>
 </table>
