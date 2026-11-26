@@ -62,7 +62,7 @@
             <b>tote</b> <a href="https://sylvain.sh/projet/tote"><img src="https://api.sylvain.sh/v6/website/badge/tote.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>Go · Bubble Tea</sub><br>
             Lanceur en terminal pour SSH, dépôts, alias et fonctions. Le successeur de MN.<br>
-            <a href="https://sylvain.sh/projet/tote">Découvrir</a> · <a href="https://github.com/totecli/tote">GitHub</a>
+            <a href="https://sylvain.sh/projet/tote">Découvrir</a> · <a href="https://github.com/totecli/tote">GitHub</a> · <a href="https://launchpad.net/~totecli/+archive/ubuntu/tote">Launchpad</a>
         </td>
     </tr>
 </table>
