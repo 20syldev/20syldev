@@ -41,7 +41,7 @@
     <a href="https://www.elastic.co/elasticsearch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/elasticsearch-dark.svg"/><img src="assets/icons/elasticsearch-light.svg" alt="Elasticsearch" title="Elasticsearch" width="48" hspace="2"/></picture></a>
     <a href="https://code.visualstudio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"/><img src="https://skillicons.dev/icons?i=vscode&theme=light" alt="VS Code" title="VS Code" width="48" hspace="2"/></picture></a>
     <br>
-    <a href="https://sylvain.sh/tech"><img src="assets/badges/tech.svg" alt="Voir les 65 technologies sur sylvain.sh"/></a>
+    <a href="https://sylvain.sh/tech"><img src="assets/badges/tech.svg" alt="Voir les 66 technologies sur sylvain.sh"/></a>
 </p>
 
 ## 🔧 Mes principaux projets
@@ -109,7 +109,7 @@
             <b>GFT</b> <a href="https://sylvain.sh/projet/gft"><img src="https://api.sylvain.sh/v6/website/badge/gft.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>Bash · CLI</sub><br>
             Infos de releases GitHub et téléchargement d'assets, sans authentification.<br>
-            <a href="https://sylvain.sh/projet/gft">Découvrir</a> · <a href="https://github.com/20syldev/gft">GitHub</a>
+            <a href="https://sylvain.sh/projet/gft">Découvrir</a> · <a href="https://github.com/20syldev/gft">GitHub</a> · <a href="https://launchpad.net/~20syldev/+archive/ubuntu/gft">Launchpad</a>
         </td>
     </tr>
     <tr>
