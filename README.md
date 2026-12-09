@@ -51,6 +51,25 @@
 <table>
     <tr>
         <td width="50%" valign="top">
+            <a href="https://sylvain.sh/projet/xhaze"><img src="assets/projects/xhaze.webp" alt="xhaze" width="100%"/></a><br>
+            <b>xhaze</b> <a href="https://sylvain.sh/projet/xhaze"><img src="https://api.sylvain.sh/v6/website/badge/xhaze.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
+            <sub>C · X11 · PAM</sub><br>
+            Verrouilleur d'écran X11, petit et sûr : l'écran se floute, le pointeur devient un cadenas, on tape son mot de passe.<br>
+            <a href="https://sylvain.sh/projet/xhaze">Découvrir</a> · <a href="https://github.com/20syldev/xhaze">GitHub</a> · <a href="https://launchpad.net/~20syldev/+archive/ubuntu/xhaze">Launchpad</a>
+        </td>
+        <td width="50%" valign="top">
+            <a href="https://sylvain.sh/projet/fsward"><img src="assets/projects/fsward.webp" alt="fsward" width="100%"/></a><br>
+            <b>fsward</b> <a href="https://sylvain.sh/projet/fsward"><img src="https://api.sylvain.sh/v6/website/badge/fsward.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
+            <sub>Rust · eBPF · Linux</sub><br>
+            Met en pause tout processus qui supprime trop de fichiers d'un coup, quel que soit l'outil qui l'a lancé.<br>
+            <a href="https://sylvain.sh/projet/fsward">Découvrir</a> · <a href="https://github.com/20syldev/fsward">GitHub</a> · <a href="https://crates.io/crates/fsward">crates.io</a>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <td width="50%" valign="top">
             <a href="https://sylvain.sh/projet/ccleanup"><img src="assets/projects/ccleanup.webp" alt="ccleanup" width="100%"/></a><br>
             <b>ccleanup</b> <a href="https://sylvain.sh/projet/ccleanup"><img src="https://api.sylvain.sh/v6/website/badge/ccleanup.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>Node.js · TypeScript · CLI</sub><br>
