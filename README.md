@@ -124,22 +124,6 @@
             <a href="https://sylvain.sh/projet/gft">Découvrir</a> · <a href="https://github.com/20syldev/gft">GitHub</a> · <a href="https://launchpad.net/~20syldev/+archive/ubuntu/gft">Launchpad</a>
         </td>
         <td width="50%" valign="top">
-            <a href="https://sylvain.sh/projet/logger"><img src="assets/projects/logger.webp" alt="Logger.ts" width="100%"/></a><br>
-            <b>Logger.ts</b> <a href="https://sylvain.sh/projet/logger"><img src="https://api.sylvain.sh/v6/website/badge/logger.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>TypeScript · Node.js</sub><br>
-            Logs structurés en JSON, avec thèmes, groupes et API HTTP intégrée.<br>
-            <a href="https://sylvain.sh/projet/logger">Découvrir</a> · <a href="https://github.com/20syldev/logger.ts">GitHub</a> · <a href="https://www.npmjs.com/package/@20syldev/logger.ts">npm</a>
-        </td>
-    </tr>
-    <tr>
-        <td width="50%" valign="top">
-            <a href="https://sylvain.sh/projet/kao"><img src="assets/projects/kao.webp" alt="Kao" width="100%"/></a><br>
-            <b>Kao</b> <a href="https://sylvain.sh/projet/kao"><img src="https://api.sylvain.sh/v6/website/badge/kao.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>TypeScript · Next.js · Ruffle</sub><br>
-            Éditeur d'avatars manga dans le navigateur, avec export HD sans perte.<br>
-            <a href="https://sylvain.sh/projet/kao">Découvrir</a> · <a href="https://github.com/20syldev/kao">GitHub</a> · <a href="https://kao.sylvain.sh">Tester l'outil</a>
-        </td>
-        <td width="50%" valign="top">
             <a href="https://sylvain.sh/projet/wispen"><img src="assets/projects/wispen.webp" alt="Wispen" width="100%"/></a><br>
             <b>Wispen</b> <a href="https://sylvain.sh/projet/wispen"><img src="https://api.sylvain.sh/v6/website/badge/wispen.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
             <sub>TypeScript · Next.js · PWA</sub><br>
@@ -156,11 +140,11 @@
             <a href="https://sylvain.sh/projet/peek">Découvrir</a> · <a href="https://github.com/20syldev/peek">GitHub</a> · <a href="https://peek.sylvain.sh">Tester l'outil</a>
         </td>
         <td width="50%" valign="top">
-            <a href="https://sylvain.sh/projet/neuron"><img src="assets/projects/neuron.webp" alt="Neuron" width="100%"/></a><br>
-            <b>Neuron</b> <a href="https://sylvain.sh/projet/neuron"><img src="https://api.sylvain.sh/v6/website/badge/neuron.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
-            <sub>TypeScript · Next.js · Réseaux de neurones</sub><br>
-            Essai interactif sur les réseaux de neurones, de l'encre au sens, sans serveur.<br>
-            <a href="https://sylvain.sh/projet/neuron">Découvrir</a> · <a href="https://github.com/20syldev/neuron">GitHub</a> · <a href="https://neuron.sylvain.sh">Tester l'outil</a>
+            <a href="https://sylvain.sh/projet/kao"><img src="assets/projects/kao.webp" alt="Kao" width="100%"/></a><br>
+            <b>Kao</b> <a href="https://sylvain.sh/projet/kao"><img src="https://api.sylvain.sh/v6/website/badge/kao.svg" alt="Statut" height="18" align="absmiddle" hspace="4"/></a><br>
+            <sub>TypeScript · Next.js · Ruffle</sub><br>
+            Éditeur d'avatars manga dans le navigateur, avec export HD sans perte.<br>
+            <a href="https://sylvain.sh/projet/kao">Découvrir</a> · <a href="https://github.com/20syldev/kao">GitHub</a> · <a href="https://kao.sylvain.sh">Tester l'outil</a>
         </td>
     </tr>
     <tr>
