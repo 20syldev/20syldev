@@ -147,11 +147,6 @@
             <a href="https://sylvain.sh/projet/wispen">Découvrir</a> · <a href="https://github.com/20syldev/wispen">GitHub</a> · <a href="https://wispen.sylvain.sh">Tester l'outil</a>
         </td>
     </tr>
-</table>
-
-### Web
-
-<table>
     <tr>
         <td width="50%" valign="top">
             <a href="https://sylvain.sh/projet/peek"><img src="assets/projects/peek.webp" alt="Peek" width="100%"/></a><br>
