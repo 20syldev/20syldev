@@ -1,4 +1,7 @@
-<a href="https://sylvain.sh"><img src="assets/banner.png" alt="Salut, moi c'est Sylvain ! Développeur Full Stack & Web Designer" width="100%"/></a>
+<p>
+    <a href="https://sylvain.sh"><img src="assets/banner.fr.png" alt="Salut, moi c'est Sylvain ! Développeur Full Stack & Web Designer" width="100%"/></a>
+    <a href="README.md"><img src="assets/badges/lang-en.svg" alt="English" align="right"/></a>
+</p>
 
 <p align="center">
     Je conçois des sites web modernes, des APIs robustes et des outils de gestion serveur.<br>
@@ -41,7 +44,7 @@
     <a href="https://www.elastic.co/elasticsearch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/elasticsearch-dark.svg"/><img src="assets/icons/elasticsearch-light.svg" alt="Elasticsearch" title="Elasticsearch" width="48" hspace="2"/></picture></a>
     <a href="https://code.visualstudio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"/><img src="https://skillicons.dev/icons?i=vscode&theme=light" alt="VS Code" title="VS Code" width="48" hspace="2"/></picture></a>
     <br>
-    <a href="https://sylvain.sh/tech"><img src="assets/badges/tech.svg" alt="Voir les 66 technologies sur sylvain.sh"/></a>
+    <a href="https://sylvain.sh/tech"><img src="assets/badges/tech.fr.svg" alt="Voir les 66 technologies sur sylvain.sh"/></a>
 </p>
 
 ## 🔧 Mes principaux projets
