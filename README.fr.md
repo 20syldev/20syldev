@@ -16,7 +16,7 @@
     <a href="https://github.com/sponsors/20syldev"><img src="assets/badges/sponsors.svg" alt="Sponsors"/></a>
 </p>
 
-## 🛠️ Technologies
+## <img src="assets/icons/heading-tech.svg" alt="" width="30" align="absmiddle"/> Technologies
 
 <p align="center">
     <a href="https://nextjs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark"/><img src="https://skillicons.dev/icons?i=nextjs&theme=light" alt="Next.js" title="Next.js" width="48" hspace="2"/></picture></a>
@@ -47,7 +47,7 @@
     <a href="https://sylvain.sh/tech"><img src="assets/badges/tech.fr.svg" alt="Voir les 66 technologies sur sylvain.sh"/></a>
 </p>
 
-## 🔧 Mes principaux projets
+## <img src="assets/icons/heading-projects.svg" alt="" width="30" align="absmiddle"/> Mes principaux projets
 
 ### À la une
 
