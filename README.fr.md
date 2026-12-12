@@ -208,6 +208,21 @@
 <p align="center">
     <a href="https://github.com/20syldev">
         <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/stats/langs.dark.svg"/>
+            <img src="assets/stats/langs.light.svg" alt="Langages les plus utilisés" width="49%"/>
+        </picture>
+    </a>
+    <a href="https://github.com/20syldev">
+        <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats.fr.dark.svg"/>
+            <img src="assets/stats/stats.fr.light.svg" alt="Statistiques GitHub" width="49%"/>
+        </picture>
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/20syldev">
+        <picture>
             <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=20syldev&theme=dark&border_radius=20&locale=fr&date_format=j%20M%5B%20Y%5D&card_width=1000&card_height=250"/>
             <img src="https://github-readme-streak-stats.herokuapp.com?user=20syldev&theme=default&border_radius=20&locale=fr&date_format=j%20M%5B%20Y%5D&card_width=1000&card_height=250" alt="Séquence de contributions"/>
         </picture>
