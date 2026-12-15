@@ -206,27 +206,12 @@
 ---
 
 <p align="center">
-    <a href="https://github.com/20syldev">
-        <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/stats/langs.dark.svg"/>
-            <img src="assets/stats/langs.light.svg" alt="Most used languages" width="49%"/>
-        </picture>
-    </a>
-    <a href="https://github.com/20syldev">
-        <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats.en.dark.svg"/>
-            <img src="assets/stats/stats.en.light.svg" alt="GitHub stats" width="49%"/>
-        </picture>
-    </a>
+    <a href="https://github.com/20syldev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/langs.dark.svg"/><img src="assets/stats/langs.light.svg" alt="Most used languages" width="49%"/></picture></a>
+    <a href="https://github.com/20syldev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats.en.dark.svg"/><img src="assets/stats/stats.en.light.svg" alt="GitHub stats" width="49%"/></picture></a>
 </p>
 
 <p align="center">
-    <a href="https://github.com/20syldev">
-        <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=20syldev&theme=dark&border_radius=20&locale=en&date_format=j%20M%5B%20Y%5D&card_width=1000&card_height=250"/>
-            <img src="https://github-readme-streak-stats.herokuapp.com?user=20syldev&theme=default&border_radius=20&locale=en&date_format=j%20M%5B%20Y%5D&card_width=1000&card_height=250" alt="Contribution streak"/>
-        </picture>
-    </a>
+    <a href="https://github.com/20syldev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=20syldev&theme=dark&border_radius=20&locale=en&date_format=j%20M%5B%20Y%5D&card_width=1000&card_height=250"/><img src="https://github-readme-streak-stats.herokuapp.com?user=20syldev&theme=default&border_radius=20&locale=en&date_format=j%20M%5B%20Y%5D&card_width=1000&card_height=250" alt="Contribution streak"/></picture></a>
     <br>
     <a href="https://github.com/20syldev"><img src="https://komarev.com/ghpvc/?username=20syldev&color=566fe3&style=flat&label=Profile+views" alt="Profile views"/></a>
 </p>

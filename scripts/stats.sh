@@ -33,6 +33,8 @@ err()  { echo -e "${RED}[FAIL]${NC} $1"; }
 API="${STATS_API:-https://github-stats-extended.vercel.app/api}"
 GH_USER="20syldev"
 OUT_DIR="$(cd "$(dirname "$0")/.." && pwd)/assets/stats"
+# The API is cached for days, URL by URL: a new value on each run gets fresh numbers in every card
+RUN="$(date +%s)"
 
 WIDTH=380
 HEIGHT=383
@@ -139,6 +141,7 @@ build_card() {
         --data-urlencode "title_color=$TEXT"
         --data-urlencode "border_radius=20"
         --data-urlencode "card_width=$WIDTH"
+        --data-urlencode "run=$RUN"
     )
 
     if [ "$kind" = "langs" ]; then
